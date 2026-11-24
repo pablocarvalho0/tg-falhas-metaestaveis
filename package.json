@@ -1,0 +1,7 @@
+{
+  "private": true,
+  "scripts": {
+    "demo": "exame_2/bancada.sh demo --pausar",
+    "demo:direto": "exame_2/bancada.sh demo"
+  }
+}
