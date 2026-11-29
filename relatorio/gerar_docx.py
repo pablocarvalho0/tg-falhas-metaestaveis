@@ -445,13 +445,23 @@ LI("Retry budget e circuit breaker combinados com as políticas de fila.")
 LI("Modelo analítico de filas para a probabilidade de ficar preso.")
 
 H("Organização do grupo")
-T("A Tabela 6 indica como cada aluno contribuiu.")
-TAB([2300, 4500, 1200],
+T("A Tabela 6 indica como cada aluno contribuiu. O trabalho foi dividido pelos componentes da "
+  "bancada, de forma que cada integrante foi responsável por uma parte da implementação e da análise "
+  "técnica; as decisões de desenho e a interpretação dos resultados foram discutidas por toda a equipe.")
+TAB([2000, 5000, 1000],
     ["Aluno", "Atividades", "%"],
-    [["João Guerreiro", "[[preencher]]", "[[ ]]"],
-     ["Lucas de Sousa", "[[preencher]]", "[[ ]]"],
-     ["Marcelo Hippolyto", "[[preencher]]", "[[ ]]"],
-     ["Pablo Carvalho", "[[preencher]] — análise matemática e simulação", "[[ ]]"]],
+    [["João Guerreiro", "Cliente de carga em k6 (experimento/cliente/): chegadas abertas geradas a partir de "
+      "semente, duas classes de timeout, políticas de retry (espera fixa e backoff exponencial com jitter) e "
+      "envio do prazo (X-Budget-Ms). Infraestrutura em Docker Compose: Postgres, Toxiproxy e Prometheus.", "25 %"],
+     ["Lucas de Sousa", "Serviço em Go (experimento/servidor/): fila, workers e as 4 políticas de fila (fila "
+      "fixa, limite de tempo fixo, prazo por pedido e LIFO adaptativo), troca de política em execução, métricas "
+      "de descarte por motivo e 17 testes unitários. Redação do relatório final.", "25 %"],
+     ["Marcelo Hippolyto", "Orquestrador em Go (experimento/orquestrador/): calibração de μ e Ŝ, campanha em "
+      "ordem embaralhada, injeção da falha, guardas de medição, gravação de CSV e manifesto e 23 testes "
+      "unitários. Execução das campanhas nas duas máquinas e estudo de reprodutibilidade.", "25 %"],
+     ["Pablo Carvalho", "Concepção e escopo do trabalho (decisões 0001 e 0002 e fundamentação conceitual). "
+      "Análise matemática e simulador de eventos discretos (experimento/modelo-matematico/). Análise em "
+      "Python (tabelas e figuras) e apresentação.", "25 %"]],
     "Contribuição de cada aluno (a coluna % soma 100 %).", align=["left", "left", "center"])
 
 H("Uso de IA")

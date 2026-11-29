@@ -336,10 +336,10 @@ Cada execução grava, em `resultados/principal/execucoes/<id>/`:
 
 | Aluno | Atividades | % |
 |---|---|---:|
-| João Guerreiro | *[preencher]* | |
-| Lucas de Sousa | *[preencher]* | |
-| Marcelo Hippolyto | *[preencher]* | |
-| Pablo Carvalho | *[preencher]*: análise matemática e simulação | |
+| João Guerreiro | Cliente de carga (`experimento/cliente/`, k6): chegadas abertas com semente, 2 classes de timeout, espera fixa e backoff com jitter, envio do prazo (`X-Budget-Ms`); infraestrutura Docker (Postgres, Toxiproxy, Prometheus) | 25 % |
+| Lucas de Sousa | Serviço em Go (`experimento/servidor/`): fila, workers e as 4 políticas de fila, métricas de descarte e 17 testes unitários; relatório final | 25 % |
+| Marcelo Hippolyto | Orquestrador em Go (`experimento/orquestrador/`): calibração, campanha embaralhada, injeção da falha, guardas de medição, CSV e manifesto, 23 testes unitários; campanhas nas duas máquinas e reprodutibilidade | 25 % |
+| Pablo Carvalho | Concepção e escopo (decisões 0001 e 0002, fundamentação); análise matemática e simulador (`experimento/modelo-matematico/`); análise em Python (`experimento/analise/`); apresentação | 25 % |
 
 ## 8. Uso de IA
 
