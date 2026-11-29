@@ -14,7 +14,9 @@ até 01/dez** no Classroom.
 | Análise matemática + simulador | `experimento/modelo-matematico/` | pronto |
 | Estatística das 3 repetições | `experimento/analise/estatistica.py` | pronto, falta rodar com os dados |
 | Apresentação (23 slides) | `apresentacao/apresentacao.html` (+ `.pdf`) | pronto, com 2 campos `[preencher]` |
-| Relatório (itens 1–8 do anexo) | `relatorio/relatorio.md` → `relatorio.pdf` | rascunho, com campos `[PREENCHER]` |
+| Relatório final no formato Word (itens 1–8 do anexo) | `relatorio/Relatorio_LabExame_CSC27.docx` (+ `.pdf`), gerado por `relatorio/gerar_docx.py` | pronto, com números da apresentação v2; faltam §7 (organização) e §8 (uso de IA), destacados em amarelo |
+| Apresentação v2 (com resultados) | `apresentacao/apresentacao_v2.pdf` | pronta, com os campos `[preencher]` do último slide |
+| Relatório (rascunho em Markdown) | `relatorio/relatorio.md` → `relatorio.pdf` | substituído pelo `.docx`; mantido como histórico |
 | Decisão da mudança de foco | `docs/decisoes/0002-pivo-politicas-de-fila.md` | pronto |
 
 ## Tarefas abertas
@@ -29,7 +31,7 @@ Marque seu nome e faça PR para a `main`.
 | 3b | Rodar a mesma campanha no Mac (máquina A) com as 3 repetições, para comparar | dono do Mac | |
 | 4 | Subir o **experimento 1** em `experimento-1/` (código + resultados) — o relatório se apoia nele | | |
 | 5 | Rodar na bancada a fila fixa a 25, 30, 35 e 40 % (2 clientes × 3 reps, ~1 h) e comparar com a simulação (`modelo-matematico/saida_transicao.txt`) | Pablo | |
-| 6 | Resolver os `[a verificar]` dos trabalhos relacionados e completar as 2 referências incompletas | | |
+| 6 | ~~Resolver os `[a verificar]` dos trabalhos relacionados e completar as 2 referências incompletas~~ (feito no `.docx`: Alvaro et al., arXiv:2510.03551; Aderaldo et al., SP&E 55(1), 2025) | | |
 | 7 | Preencher **organização do grupo** (relatório §7 + último slide): atividades e % | todos | |
 | 8 | Preencher **uso de IA** (relatório §8 + último slide), com honestidade, por pessoa | todos | |
 | 9 | Cada um lê a fundo a parte do código pela qual responde e consegue explicá-la na arguição | todos | |
